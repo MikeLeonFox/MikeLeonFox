@@ -1,16 +1,36 @@
-## Hi there 👋
+# Mike Fox
 
-<!--
-**MikeLeonFox/MikeLeonFox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT apprentice (Fachinformatiker für Systemintegration) at MaibornWolff in Munich.
+Day job is DevOps and cloud infrastructure. Nights and weekends are for the homelab.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work with
+
+**Infrastructure & DevOps**
+k3s, Kubernetes, Docker, Traefik, Vault, Prometheus, Grafana, Alertmanager, Ansible, GitLab CI/CD
+
+**IoT**
+ESPHome, Home Assistant, Olimex ESP32-POE-ISO, DHT22, MQTT
+
+**Cloud**
+Microsoft Azure, Docker Swarm, Dokploy
+
+**Dev**
+TypeScript, Next.js, Swift/SwiftUI, Python, Shell
+
+---
+
+## What I'm building
+
+- Homelab infrastructure that has long outgrown "small side project" status
+- IoT sensor deployments for real-time monitoring and alerting
+- iOS apps under Fox & Capital Limited, a UK private limited company for personal tech projects
+
+---
+
+## Elsewhere
+
+- Portfolio: [hk46.de](https://hk46.de)
+- LinkedIn: [linkedin.com/in/fox-mike](https://linkedin.com/in/fox-mike)
+- Contact: hello@hk46.de
