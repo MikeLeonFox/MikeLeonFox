@@ -31,6 +31,6 @@ TypeScript, Next.js, Swift/SwiftUI, Python, Shell
 
 ## Elsewhere
 
-- Portfolio: [mikefox.cloud](https://mikefox.cloud)
+- Company: [mikefox.cloud](https://varell.co)
 - LinkedIn: [linkedin.com/in/fox-mike](https://linkedin.com/in/fox-mike)
-- Contact: hello@hk46.de
+- Contact: hello@varell.co
